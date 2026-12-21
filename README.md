@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.10** — Cruzamento Netflix muito mais rápido: títulos agrupados no banco, nome já normalizado e processamento em paralelo.
+
 - **v3.9** — Botão Netflix fixo e instantâneo na tela inicial, com resultado do cruzamento guardado para abrir na hora.
 
 - **v3.8** — Correção de travamento e do botão Netflix: cruzamento em segundo plano, busca em lote e casamento de nomes mais forte.
