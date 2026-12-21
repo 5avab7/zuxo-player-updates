@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcao da atualizacao na Fire TV e controles do player refeitos para o controle remoto."
+  "notes": "Organizacao: categorias A-Z, ocultar e fixar categorias, lista por arquivo e backup criptografado."
 }
