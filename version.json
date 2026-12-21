@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Novo nome: agora e Zumo Player. Mesma lista, mesmos favoritos, so o nome mudou."
+  "notes": "Controles do player refeitos para a TV: fileira unica, foco bem visivel no controle remoto e barra que nao some no meio da navegacao."
 }
