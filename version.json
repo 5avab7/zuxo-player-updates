@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "3.11",
+  "versionCode": 34,
+  "versionName": "3.12",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Netflix instantaneo: cruzamento so de filmes e series, calculado uma vez e reutilizado."
+  "notes": "Correcao do catalogo Netflix: arquivo agora carrega de verdade e o cruzamento encontra os titulos."
 }

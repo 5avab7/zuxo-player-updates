@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.12** — Correção do catálogo Netflix: o arquivo agora carrega de verdade e o cruzamento encontra os títulos.
+
 - **v3.11** — Netflix instantâneo: cruzamento só de filmes e séries, títulos aparecendo na página conforme são encontrados e resultado reutilizado por 24 horas.
 
 - **v3.10** — Cruzamento Netflix muito mais rápido: títulos agrupados no banco, nome já normalizado e processamento em paralelo.
