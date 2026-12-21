@@ -1,1 +1,93 @@
-# zuxo-player-updates
+# Zuxo Player
+
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.9-blue)
+![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
+![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
+
+Player de listas **M3U** e **Xtream Codes** para Android e Android TV, rápido,
+leve e feito para funcionar bem até em aparelhos fracos. O Zuxo Player **não
+traz nenhum conteúdo embutido**: ele reproduz a lista que o próprio usuário
+adiciona, com os dados guardados somente no aparelho dele.
+
+Este repositório é o **canal oficial de atualizações** do aplicativo. É daqui
+que o app, com um único botão, verifica, baixa e instala a versão nova.
+
+## Destaques
+
+- **TV ao vivo, Filmes e Séries** organizados em seções separadas, sem misturar
+- **Lupa de pesquisa em cada seção**, isolada: em Filmes só aparecem filmes,
+  na TV só canais, em Séries só séries
+- **Busca simplificada**: ignora acento, hífen e pontuação — `homem aranha`
+  encontra *Homem-Aranha*, `acao` encontra *Ação*
+- **Atualização com um botão**, sem link para colar: o endereço oficial vem
+  embutido no app e a verificação é automática
+- **Favoritos, Recentes e Continuar assistindo**, com posição salva
+- **Séries com temporadas e episódios**, guia de programação (EPG XMLTV)
+- **Privacidade de verdade**: listas, senhas e endereços criptografados no
+  aparelho, sem backup em nuvem, sem rastreadores e sem anúncios
+- **Conexão robusta**: nova tentativa automática em modo compatível e DNS
+  reserva quando o DNS do aparelho bloqueia o servidor da lista
+- **Feito para TV e celular**: navegação por controle remoto e toque,
+  Picture-in-Picture e menu sempre acessível, inclusive em telas baixas
+
+## Como atualizar
+
+1. Abra o Zuxo Player e vá em **Configurações** (engrenagem no menu)
+2. Se houver versão nova, o botão mostra **"Atualizar para vX"**
+3. Toque no botão e confirme a instalação quando o Android pedir
+
+Pronto. Suas listas, favoritos e posições são mantidos. Antes de instalar, o
+app confere se o arquivo é do mesmo aplicativo, se a versão é mais nova e se a
+assinatura é a mesma da versão instalada. Qualquer arquivo diferente é
+recusado e apagado.
+
+## Privacidade e segurança
+
+- Tudo o que você adiciona fica **exclusivamente no seu aparelho e no seu
+  perfil**. Compartilhar o APK manda o aplicativo limpo, sem nenhum dado seu
+- URLs de listas e senhas são guardadas **criptografadas** (AES/GCM com chave
+  no Android Keystore do aparelho)
+- Backup automático e transferência para outro aparelho ficam **desligados**
+- Bloqueio de captura de tela e da prévia nos recentes, ligado por padrão
+- Botão para **apagar todos os dados** do aparelho, voltando ao estado inicial
+- Nenhum SDK de anúncios ou rastreamento
+
+## Sobre este repositório
+
+| Arquivo | Para que serve |
+| --- | --- |
+| `version.json` | Versão publicada e notas da atualização, consultado pelo app |
+| `zuxo-player.apk.b64` | APK da versão atual, publicado em base64 |
+| `README.md` | Esta página |
+
+O repositório é público porque o aplicativo baixa a atualização sem login.
+Aqui dentro vai somente o arquivo de versão e o APK do próprio app — nenhum
+dado de usuário, nenhuma lista e nenhuma senha.
+
+## Histórico de versões
+
+- **v1.9** — Correção do carregamento infinito ao pesquisar
+- **v1.8** — Busca simplificada em todas as seções, sem hífen nem acento
+- **v1.7** — DNS reserva automático quando o DNS do aparelho bloqueia a lista
+- **v1.6** — Atualização só com um botão, sem link para colar
+- **v1.5** — Correção do erro de rede ao adicionar lista, com modo compatível
+- **v1.4** — Lupa de pesquisa isolada em cada seção
+- **v1.3** — Engrenagem de Configurações fixa e sempre visível no menu
+- **v1.2** — Privacidade reforçada: dados só no aparelho e APK limpo
+- **v1.1** — Seção de atualização do app nas Configurações
+- **v1.0** — Primeira versão: M3U, Xtream Codes, EPG, favoritos e séries
+
+## Tecnologia
+
+Kotlin, Jetpack Compose, Media3/ExoPlayer, Room, OkHttp, Coil e WorkManager.
+Android 5.0 ou superior (minSdk 21), celular e TV.
+
+## Aviso
+
+O Zuxo Player é apenas um reprodutor. Ele não fornece, hospeda nem indica
+nenhum conteúdo, lista ou servidor. O usuário é responsável pelas listas que
+adiciona e pelo uso que faz delas.
+
+## Licença
+
+Projeto pessoal. Todos os direitos reservados.
