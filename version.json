@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Player nivel pro: memoria de audio e legenda por item, velocidade de reproducao, canal anterior assistido e download offline de filmes e episodios."
+  "notes": "Correcao do player: toque na tela mostra e esconde os controles, toque duplo avanca e volta 10 segundos, e as barras do sistema somem enquanto assiste."
 }
