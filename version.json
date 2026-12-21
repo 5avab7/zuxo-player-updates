@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "3.6",
+  "versionCode": 29,
+  "versionName": "3.7",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Botao Netflix na tela inicial: cruza o catalogo Netflix Brasil com a sua lista e mostra por categorias o que voce ja tem."
+  "notes": "Botao Netflix na tela inicial e correcao da busca de atualizacao para nunca ficar presa no cache."
 }
