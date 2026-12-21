@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.16** — Netflix com teto de 12.369 por categoria, calculado da maior categoria do catálogo mais 10 mil.
+
 - **v3.15** — Netflix sem teto baixo por categoria: traz todos os títulos da lista que estão no catálogo.
 
 - **v3.14** — Lupa no canto superior direito da página Netflix para buscar por nome.
