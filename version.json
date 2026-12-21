@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.0.1",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Perfis separados e PIN parental: favoritos e historico por perfil, categorias bloqueaveis."
+  "notes": "Correcao: campo de texto nao abre mais o teclado so de passar o foco do controle; abre ao confirmar com OK ou tocar."
 }
