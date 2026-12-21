@@ -1,11 +1,11 @@
-# Zuxo Player
+# Zumo Player
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.5-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.6-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
 
 Player de listas **M3U** e **Xtream Codes** para Android e Android TV, rápido,
-leve e feito para funcionar bem até em aparelhos fracos. O Zuxo Player **não
+leve e feito para funcionar bem até em aparelhos fracos. O Zumo Player **não
 traz nenhum conteúdo embutido**: ele reproduz a lista que o próprio usuário
 adiciona, com os dados guardados somente no aparelho dele.
 
@@ -34,7 +34,7 @@ que o app, com um único botão, verifica, baixa e instala a versão nova.
 
 ## Como atualizar
 
-1. Abra o Zuxo Player e vá em **Configurações** (engrenagem no menu)
+1. Abra o Zumo Player e vá em **Configurações** (engrenagem no menu)
 2. Se houver versão nova, o botão mostra **"Atualizar para vX"**
 3. Toque no botão e confirme a instalação quando o Android pedir
 
@@ -68,6 +68,7 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v2.6** — Novo nome: Zumo Player
 - **v2.5** — Vídeo em tela cheia de ponta a ponta, sem faixa preta
 - **v2.4** — Correção do toque nos controles e modo imersivo
 - **v2.3** — Player nível pro: memória de faixas, velocidade, canal anterior e download offline
@@ -92,7 +93,7 @@ Android 5.0 ou superior (minSdk 21), celular e TV.
 
 ## Aviso
 
-O Zuxo Player é apenas um reprodutor. Ele não fornece, hospeda nem indica
+O Zumo Player é apenas um reprodutor. Ele não fornece, hospeda nem indica
 nenhum conteúdo, lista ou servidor. O usuário é responsável pelas listas que
 adiciona e pelo uso que faz delas.
 
