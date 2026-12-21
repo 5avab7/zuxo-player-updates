@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Correção do carregamento infinito ao pesquisar: a busca simplificada agora carrega e mostra os resultados normalmente."
+  "notes": "V2 com tela inicial nova: Continuar assistindo, Favoritos, Recentes e destaques da sua lista logo ao abrir o app."
 }
