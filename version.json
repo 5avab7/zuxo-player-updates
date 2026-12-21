@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "3.14",
+  "versionCode": 37,
+  "versionName": "3.15",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Lupa no canto superior direito da pagina Netflix para buscar por nome."
+  "notes": "Netflix sem teto baixo por categoria: agora traz todos os titulos da sua lista que estao no catalogo."
 }

@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.15** — Netflix sem teto baixo por categoria: traz todos os títulos da lista que estão no catálogo.
+
 - **v3.14** — Lupa no canto superior direito da página Netflix para buscar por nome.
 
 - **v3.13** — Página Netflix com abas Filmes • Séries no topo central, cada uma com suas categorias.
