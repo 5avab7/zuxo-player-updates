@@ -1,6 +1,6 @@
 # Zuxo Player
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.2-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.3-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
 
@@ -68,6 +68,7 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v2.3** — Player nível pro: memória de faixas, velocidade, canal anterior e download offline
 - **v2.2** — Guia automático e casamento por nome do canal
 - **v2.1** — Guia de programação completo, com lembrete e voltar na programação
 - **v2.0** — Tela inicial nova: Continuar assistindo, Favoritos, Recentes e destaques

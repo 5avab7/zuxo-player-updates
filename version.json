@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "O guia agora se busca sozinho: lista Xtream sem endereco de EPG ganha o xmltv do mesmo servidor, e o casamento por nome do canal entra como reserva."
+  "notes": "Player nivel pro: memoria de audio e legenda por item, velocidade de reproducao, canal anterior assistido e download offline de filmes e episodios."
 }
