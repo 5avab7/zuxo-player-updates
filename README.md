@@ -1,6 +1,6 @@
 # Zuxo Player
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.0-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.1-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
 
@@ -15,6 +15,7 @@ que o app, com um único botão, verifica, baixa e instala a versão nova.
 ## Destaques
 
 - **TV ao vivo, Filmes e Séries** organizados em seções separadas, sem misturar
+- **Guia de programação** por canal e horário, com lembrete e voltar na programação
 - **Tela inicial** com Continuar assistindo, Favoritos, Recentes e destaques da sua lista
 - **Lupa de pesquisa em cada seção**, isolada: em Filmes só aparecem filmes,
   na TV só canais, em Séries só séries
@@ -67,6 +68,7 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v2.1** — Guia de programação completo, com lembrete e voltar na programação
 - **v2.0** — Tela inicial nova: Continuar assistindo, Favoritos, Recentes e destaques
 - **v1.9** — Correção do carregamento infinito ao pesquisar
 - **v1.8** — Busca simplificada em todas as seções, sem hífen nem acento

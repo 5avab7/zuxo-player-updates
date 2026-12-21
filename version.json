@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "V2 com tela inicial nova: Continuar assistindo, Favoritos, Recentes e destaques da sua lista logo ao abrir o app."
+  "notes": "Guia de programação completo: grade por canal e horário, lembrete de programa futuro e voltar na programação quando o servidor permite."
 }
