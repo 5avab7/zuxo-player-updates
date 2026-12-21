@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.17** — Correções: teclado só no clique, série abre temporadas, botão Netflix menor com imagem, casamento aproximado e navegação entre categorias.
+
 - **v3.16** — Netflix com teto de 12.369 por categoria, calculado da maior categoria do catálogo mais 10 mil.
 
 - **v3.15** — Netflix sem teto baixo por categoria: traz todos os títulos da lista que estão no catálogo.

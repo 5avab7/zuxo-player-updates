@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "3.16",
+  "versionCode": 39,
+  "versionName": "3.17",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Netflix com teto de 12.369 por categoria, calculado da maior categoria do catalogo mais 10 mil."
+  "notes": "Correcoes: teclado so no clique, serie abre temporadas, botao Netflix menor, casamento aproximado e navegacao entre categorias."
 }
