@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "3.4",
+  "versionCode": 27,
+  "versionName": "3.5",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Repaginada moderna: destaque na tela inicial, cartoes com foco animado, menu em vidro fosco e visual premium."
+  "notes": "Hero em Filmes e Series acompanhando o foco, posteres maiores e transicao suave entre secoes."
 }
