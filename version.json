@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "3.10",
+  "versionCode": 33,
+  "versionName": "3.11",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Cruzamento Netflix muito mais rapido: titulos agrupados no banco e processamento em paralelo."
+  "notes": "Netflix instantaneo: cruzamento so de filmes e series, calculado uma vez e reutilizado."
 }

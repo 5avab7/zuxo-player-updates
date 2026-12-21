@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.11** — Netflix instantâneo: cruzamento só de filmes e séries, títulos aparecendo na página conforme são encontrados e resultado reutilizado por 24 horas.
+
 - **v3.10** — Cruzamento Netflix muito mais rápido: títulos agrupados no banco, nome já normalizado e processamento em paralelo.
 
 - **v3.9** — Botão Netflix fixo e instantâneo na tela inicial, com resultado do cruzamento guardado para abrir na hora.
