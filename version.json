@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Correcao do player: toque na tela mostra e esconde os controles, toque duplo avanca e volta 10 segundos, e as barras do sistema somem enquanto assiste."
+  "notes": "Video em tela cheia de verdade: some a faixa preta da lateral, o player ocupa a tela inteira de ponta a ponta."
 }
