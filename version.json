@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "3.18",
+  "versionCode": 41,
+  "versionName": "3.19",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcao: app nao fecha navegando e serie abre temporadas e episodios."
+  "notes": "Player limpo: titulo em cima, controles no centro, icones transparentes e barra vermelha."
 }

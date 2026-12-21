@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.19** — Player limpo: título em cima, controles no centro, ícones transparentes e barra vermelha.
+
 - **v3.18** — Correção: app não fecha navegando e série abre temporadas e episódios.
 
 - **v3.17** — Correções: teclado só no clique, série abre temporadas, botão Netflix menor com imagem, casamento aproximado e navegação entre categorias.
