@@ -1,0 +1,6 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "zuxo-player.apk.b64",
+  "notes": "Atualização só com um botão, sem link: o endereço oficial vem embutido e o app verifica sozinho se há versão nova."
+}
