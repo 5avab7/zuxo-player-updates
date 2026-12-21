@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Organizacao: categorias A-Z, ocultar e fixar categorias, lista por arquivo e backup criptografado."
+  "notes": "Perfis separados e PIN parental: favoritos e historico por perfil, categorias bloqueaveis."
 }
