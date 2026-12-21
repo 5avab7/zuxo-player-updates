@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.20** — Canal ao vivo religa sozinho se congelar ou chegar ao fim do trecho.
+
 - **v3.19** — Player limpo: título em cima, controles no centro, ícones transparentes e barra vermelha.
 
 - **v3.18** — Correção: app não fecha navegando e série abre temporadas e episódios.
