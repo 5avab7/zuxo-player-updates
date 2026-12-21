@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "3.12",
+  "versionCode": 35,
+  "versionName": "3.13",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcao do catalogo Netflix: arquivo agora carrega de verdade e o cruzamento encontra os titulos."
+  "notes": "Pagina Netflix com abas Filmes e Series no topo central, cada uma com suas categorias."
 }

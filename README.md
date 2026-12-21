@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.13** — Página Netflix com abas Filmes • Séries no topo central, cada uma com suas categorias.
+
 - **v3.12** — Correção do catálogo Netflix: o arquivo agora carrega de verdade e o cruzamento encontra os títulos.
 
 - **v3.11** — Netflix instantâneo: cruzamento só de filmes e séries, títulos aparecendo na página conforme são encontrados e resultado reutilizado por 24 horas.
