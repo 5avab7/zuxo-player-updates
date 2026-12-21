@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.3",
+  "versionCode": 26,
+  "versionName": "3.4",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Temas, bloqueio do app ao abrir com PIN e aviso de nova versao ao abrir."
+  "notes": "Repaginada moderna: destaque na tela inicial, cartoes com foco animado, menu em vidro fosco e visual premium."
 }

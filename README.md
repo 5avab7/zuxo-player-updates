@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.4** — Repaginada moderna com a skill de designer: hero de destaque na tela inicial, cartões que crescem no foco do controle, menu lateral em vidro fosco simulado sem blur, seleção em pílula e design system com tokens de espaçamento e raio.
+
 - **v3.3** — Temas, bloqueio ao abrir e aviso de nova versão
 - **v3.2** — Legenda ajustável, busca no guia, multitelas, desempenho e acessibilidade
 - **v3.1** — Início inteligente, busca por voz e player com fonte reserva
