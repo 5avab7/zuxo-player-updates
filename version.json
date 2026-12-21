@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Busca simplificada em todas as seções: homem aranha encontra Homem-Aranha, acao encontra Ação, sem precisar de hífen nem acento."
+  "notes": "Correção do carregamento infinito ao pesquisar: a busca simplificada agora carrega e mostra os resultados normalmente."
 }
