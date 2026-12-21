@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "3.13",
+  "versionCode": 36,
+  "versionName": "3.14",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Pagina Netflix com abas Filmes e Series no topo central, cada uma com suas categorias."
+  "notes": "Lupa no canto superior direito da pagina Netflix para buscar por nome."
 }
