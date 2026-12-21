@@ -1,6 +1,6 @@
 # Zumo Player
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-3.1-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-3.2-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
 
@@ -68,6 +68,7 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.2** — Legenda ajustável, busca no guia, multitelas, desempenho e acessibilidade
 - **v3.1** — Início inteligente, busca por voz e player com fonte reserva
 - **v3.0** — Perfis separados e PIN parental
 - **v2.9** — Organização: categorias, lista por arquivo e backup criptografado

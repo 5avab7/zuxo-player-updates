@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "3.1",
+  "versionCode": 24,
+  "versionName": "3.2",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Inicio inteligente (Para voce e Novidades), busca por voz e sinonimos, player com fonte reserva e diagnostico."
+  "notes": "Legenda ajustavel, busca no guia, continuar em outro aparelho pelo backup, desempenho e texto maior."
 }
