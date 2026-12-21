@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Correção do erro de endereço não encontrado ao baixar a lista: DNS reserva automático quando o DNS do aparelho bloqueia o servidor."
+  "notes": "Busca simplificada em todas as seções: homem aranha encontra Homem-Aranha, acao encontra Ação, sem precisar de hífen nem acento."
 }
