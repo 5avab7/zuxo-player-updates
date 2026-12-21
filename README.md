@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.8** — Correção de travamento e do botão Netflix: cruzamento em segundo plano, busca em lote e casamento de nomes mais forte.
+
 - **v3.7** — Botão Netflix na tela inicial e correção da busca de atualização, que agora fura o cache do canal.
 
 - **v3.6** — Botão Netflix na tela inicial: catálogo Netflix Brasil embutido cruzado com a lista do usuário, página por categorias só com o que ele já tem.
