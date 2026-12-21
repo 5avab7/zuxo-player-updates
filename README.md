@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.18** — Correção: app não fecha navegando e série abre temporadas e episódios.
+
 - **v3.17** — Correções: teclado só no clique, série abre temporadas, botão Netflix menor com imagem, casamento aproximado e navegação entre categorias.
 
 - **v3.16** — Netflix com teto de 12.369 por categoria, calculado da maior categoria do catálogo mais 10 mil.

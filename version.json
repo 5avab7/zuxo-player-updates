@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "3.17",
+  "versionCode": 40,
+  "versionName": "3.18",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcoes: teclado so no clique, serie abre temporadas, botao Netflix menor, casamento aproximado e navegacao entre categorias."
+  "notes": "Correcao: app nao fecha navegando e serie abre temporadas e episodios."
 }
