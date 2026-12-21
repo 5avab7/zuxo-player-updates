@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "zuxo-player.apk.b64",
-  "notes": "Guia de programação completo: grade por canal e horário, lembrete de programa futuro e voltar na programação quando o servidor permite."
+  "notes": "O guia agora se busca sozinho: lista Xtream sem endereco de EPG ganha o xmltv do mesmo servidor, e o casamento por nome do canal entra como reserva."
 }
