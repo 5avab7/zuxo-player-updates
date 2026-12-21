@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "3.8",
+  "versionCode": 31,
+  "versionName": "3.9",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcao de travamento e do botao Netflix: cruzamento em segundo plano e casamento de nomes mais forte."
+  "notes": "Botao Netflix fixo e instantaneo na tela inicial, com resultado guardado para abrir na hora."
 }
