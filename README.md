@@ -1,6 +1,6 @@
 # Zumo Player
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.7-blue)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.8-blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Android%20%7C%20Android%20TV-green)
 ![Atualização](https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-1%20bot%C3%A3o-orange)
 
@@ -68,6 +68,7 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v2.8** — Correção da atualização na Fire TV
 - **v2.7** — Controles do player refeitos para o controle remoto
 - **v2.6** — Novo nome: Zumo Player
 - **v2.5** — Vídeo em tela cheia de ponta a ponta, sem faixa preta

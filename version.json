@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Controles do player refeitos para a TV: fileira unica, foco bem visivel no controle remoto e barra que nao some no meio da navegacao."
+  "notes": "Correcao da atualizacao na Fire TV e controles do player refeitos para o controle remoto."
 }
