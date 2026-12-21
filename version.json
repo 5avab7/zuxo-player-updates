@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.2",
+  "versionCode": 25,
+  "versionName": "3.3",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Legenda ajustavel, busca no guia, continuar em outro aparelho pelo backup, desempenho e texto maior."
+  "notes": "Temas, bloqueio do app ao abrir com PIN e aviso de nova versao ao abrir."
 }
