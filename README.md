@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.6** — Botão Netflix na tela inicial: catálogo Netflix Brasil embutido cruzado com a lista do usuário, página por categorias só com o que ele já tem.
+
 - **v3.5** — Hero em Filmes e Séries acompanhando o item focado, pôsteres maiores nas grades e fileiras e transição suave entre seções.
 
 - **v3.4** — Repaginada moderna com a skill de designer: hero de destaque na tela inicial, cartões que crescem no foco do controle, menu lateral em vidro fosco simulado sem blur, seleção em pílula e design system com tokens de espaçamento e raio.

@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.5",
+  "versionCode": 28,
+  "versionName": "3.6",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Hero em Filmes e Series acompanhando o foco, posteres maiores e transicao suave entre secoes."
+  "notes": "Botao Netflix na tela inicial: cruza o catalogo Netflix Brasil com a sua lista e mostra por categorias o que voce ja tem."
 }
