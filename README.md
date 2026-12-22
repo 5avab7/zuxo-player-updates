@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.28** — App funciona na horizontal e na vertical no celular.
+
 - **v3.27** — Foco do player corrigido: seta mostra controles e foca no pausar.
 
 - **v3.26** — Voltar leva para a barra de navegação, sair com Voltar duplo e próximo episódio no player de série.

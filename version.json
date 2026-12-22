@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "3.27",
+  "versionCode": 50,
+  "versionName": "3.28",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Foco do player corrigido: seta mostra controles e foca no pausar."
+  "notes": "App funciona na horizontal e na vertical no celular."
 }
