@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "3.28",
+  "versionCode": 51,
+  "versionName": "3.29",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "App funciona na horizontal e na vertical no celular."
+  "notes": "Barra de navegacao e destaque formatados na vertical."
 }

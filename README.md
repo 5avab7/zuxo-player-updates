@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.29** — Barra de navegação e destaque formatados na vertical.
+
 - **v3.28** — App funciona na horizontal e na vertical no celular.
 
 - **v3.27** — Foco do player corrigido: seta mostra controles e foca no pausar.
