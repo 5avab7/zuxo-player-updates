@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "3.30",
+  "versionCode": 53,
+  "versionName": "4.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Foco da barra visivel e botoes da lista navegaveis na TV."
+  "notes": "V4: abertura, perfis com avatar e plataformas Netflix, Apple TV, HBO Max, Disney+ e Paramount+."
 }
