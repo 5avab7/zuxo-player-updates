@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "3.21",
+  "versionCode": 44,
+  "versionName": "3.22",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Buffer do canal ao vivo corrigido na causa, sem ciclo de carregamento."
+  "notes": "Auditoria completa: reproducao sem timeout, desempenho e limpeza de codigo."
 }

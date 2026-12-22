@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.22** — Auditoria completa: reprodução sem timeout, desempenho e limpeza de código.
+
 - **v3.21** — Buffer do canal ao vivo corrigido na causa, sem ciclo de carregamento.
 
 - **v3.20** — Canal ao vivo religa sozinho se congelar ou chegar ao fim do trecho.
