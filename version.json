@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "3.25",
+  "versionCode": 48,
+  "versionName": "3.26",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Secao de series carrega rapido, sem carregamento infinito."
+  "notes": "Voltar leva para a barra de navegacao e player de serie tem proximo episodio."
 }

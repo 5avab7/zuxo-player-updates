@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.26** — Voltar leva para a barra de navegação, sair com Voltar duplo e próximo episódio no player de série.
+
 - **v3.25** — Seção de séries carrega rápido, sem carregamento infinito.
 
 - **v3.24** — Novo layout: barra inferior, banner girando e botões de plataformas.
