@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "3.26",
+  "versionCode": 49,
+  "versionName": "3.27",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Voltar leva para a barra de navegacao e player de serie tem proximo episodio."
+  "notes": "Foco do player corrigido: seta mostra controles e foca no pausar."
 }
