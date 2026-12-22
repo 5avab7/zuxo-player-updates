@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "3.23",
+  "versionCode": 46,
+  "versionName": "3.24",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Auditoria parte 2: player mais leve, DNS com cache e limpeza."
+  "notes": "Novo layout: barra inferior, banner girando e botoes de plataformas."
 }

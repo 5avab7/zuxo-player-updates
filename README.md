@@ -68,6 +68,8 @@ dado de usuário, nenhuma lista e nenhuma senha.
 
 ## Histórico de versões
 
+- **v3.24** — Novo layout: barra inferior, banner girando e botões de plataformas.
+
 - **v3.23** — Auditoria parte 2: player mais leve, DNS com cache e limpeza.
 
 - **v3.22** — Auditoria completa: reprodução sem timeout, desempenho e limpeza de código.
