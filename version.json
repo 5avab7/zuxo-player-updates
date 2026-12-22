@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "4.0.1",
+  "versionCode": 55,
+  "versionName": "4.0.2",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Aba ativa legivel, imagem Disney encaixada e perfis na barra."
+  "notes": "Foco ja no perfil ao abrir a selecao de perfis."
 }
