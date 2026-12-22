@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "3.29",
+  "versionCode": 52,
+  "versionName": "3.30",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Barra de navegacao e destaque formatados na vertical."
+  "notes": "Foco da barra visivel e botoes da lista navegaveis na TV."
 }
