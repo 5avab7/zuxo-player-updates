@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "3.24",
+  "versionCode": 47,
+  "versionName": "3.25",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Novo layout: barra inferior, banner girando e botoes de plataformas."
+  "notes": "Secao de series carrega rapido, sem carregamento infinito."
 }
