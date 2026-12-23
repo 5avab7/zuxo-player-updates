@@ -2,41 +2,77 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Painel Zumo</title>
 <style>body{font-family:system-ui;background:#0B0E14;color:#fff;margin:0;padding:16px}
-input,button{font-size:16px;padding:12px;border-radius:10px;border:1px solid #333;background:#161b26;color:#fff;width:100%;box-sizing:border-box;margin:6px 0}
+input,button,select{font-size:16px;padding:12px;border-radius:10px;border:1px solid #333;background:#161b26;color:#fff;width:100%;box-sizing:border-box;margin:6px 0}
 button{background:#F59E0B;color:#000;font-weight:700;border:0}
 .card{background:#121722;border-radius:14px;padding:14px;margin:10px 0}
-.row{display:flex;gap:8px}.row button{flex:1}.muted{color:#9aa4b2;font-size:14px}</style></head>
+.row{display:flex;gap:8px}.row button{flex:1}.muted{color:#9aa4b2;font-size:14px}
+label{color:#9aa4b2;font-size:14px}</style></head>
 <body><h2>Painel Zumo Player</h2>
-<div id="login"><div style="display:flex;gap:8px"><input id="senha" type="password" placeholder="Senha do painel" style="flex:1"><button type="button" style="width:56px" onclick="olho()">👁</button></div><p id="erro" style="color:#f87171"></p>
+<div id="login"><div style="display:flex;gap:8px">
+<input id="senha" type="password" placeholder="Senha do painel" style="flex:1">
+<button type="button" style="width:56px" onclick="olho()">👁</button></div>
+<p id="erro" style="color:#f87171"></p>
 <button onclick="entrar()">Entrar</button></div>
 <div id="app" style="display:none">
 <h3>Novo cliente</h3>
-<input id="u" placeholder="Usuário"><input id="s" placeholder="Senha do cliente">
-<input id="dias" type="number" value="30" placeholder="Dias">
-<input id="lista" placeholder="URL da lista (opcional)">
+<label>Usuário do app</label><input id="u" placeholder="Usuário">
+<label>Senha do app</label><input id="s" placeholder="Senha do cliente">
+<label>Dias de assinatura</label><input id="dias" type="number" value="30">
+<h3>Lista do cliente</h3>
+<label>Tipo de lista</label>
+<select id="tipo" onchange="trocarTipo()">
+<option value="xtream">Xtream Codes (servidor, usuário e senha)</option>
+<option value="m3u">M3U (endereço da lista)</option></select>
+<div id="camposXtream">
+<label>Servidor</label><input id="servidor" placeholder="http://servidor.com:porta">
+<label>Usuário da lista</label><input id="listaUsuario" placeholder="Usuário da lista">
+<label>Senha da lista</label><input id="listaSenha" placeholder="Senha da lista"></div>
+<div id="camposM3u" style="display:none">
+<label>Endereço M3U</label><input id="m3u" placeholder="http://.../lista.m3u"></div>
+<label>EPG (opcional)</label><input id="epg" placeholder="http://.../epg.xml">
 <button onclick="criar()">Criar cliente</button>
+<p id="msg" style="color:#f87171"></p>
 <h3>Clientes</h3><div id="listaClientes"></div></div>
 <script>
 const API="https://kafwilykcxzocdioxtpg.supabase.co/functions/v1/admin";
 const KEY="sb_publishable_65Oi1JxqrknJwqdirXxLDg_kOLGppXU";
 let senha="";
+function olho(){const i=document.getElementById("senha");i.type=i.type==="password"?"text":"password";}
+function trocarTipo(){const t=document.getElementById("tipo").value;
+ document.getElementById("camposXtream").style.display=t==="xtream"?"block":"none";
+ document.getElementById("camposM3u").style.display=t==="m3u"?"block":"none";}
+function montarLista(){
+ const t=document.getElementById("tipo").value;
+ if(t==="m3u") return document.getElementById("m3u").value.trim()||null;
+ const srv=document.getElementById("servidor").value.trim().replace(/\/+$/,"");
+ const lu=document.getElementById("listaUsuario").value.trim();
+ const ls=document.getElementById("listaSenha").value.trim();
+ if(!srv||!lu||!ls) return null;
+ const base=/^https?:\/\//i.test(srv)?srv:"http://"+srv;
+ return base+"/get.php?username="+encodeURIComponent(lu)
+  +"&password="+encodeURIComponent(ls)+"&type=m3u_plus&output=ts";}
 async function chamar(acao,dados={}){
  const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json",
  "Authorization":"Bearer "+KEY,"apikey":KEY,"x-admin-senha":senha},
  body:JSON.stringify({acao,...dados})});
- return r.json();
-}
-function olho(){const i=document.getElementById("senha");i.type=i.type==="password"?"text":"password";}
+ return r.json();}
 async function entrar(){senha=document.getElementById("senha").value;
  const e=document.getElementById("erro");e.textContent="Entrando...";
  try{const r=await chamar("listar"); if(r.erro){e.textContent="Senha errada";return}
  document.getElementById("login").style.display="none";
- document.getElementById("app").style.display="block"; mostrar(r.clientes);}catch(err){e.textContent="Erro de conexao: "+err.message;}}
+ document.getElementById("app").style.display="block"; mostrar(r.clientes);}
+ catch(err){e.textContent="Erro de conexao: "+err.message;}}
 function mostrar(cs){document.getElementById("listaClientes").innerHTML=cs.map(c=>
  `<div class="card"><b>${c.usuario}</b> <span class="muted">${c.status} · renova ${c.renova_em}</span>
  <div class="row"><button onclick="acao('renovar','${c.usuario}')">+30 dias</button>
  <button onclick="acao('${c.status==="ativo"?"bloquear":"ativar"}','${c.usuario}')">${c.status==="ativo"?"Bloquear":"Ativar"}</button></div></div>`).join("");}
 async function acao(a,u){const r=await chamar(a,{usuario:u});mostrar(r.clientes);}
-async function criar(){const r=await chamar("criar",{usuario:u.value,senhaCliente:s.value,
- dias:+dias.value,listaUrl:lista.value||null}); if(r.erro){alert(r.erro);return} mostrar(r.clientes);}
+async function criar(){
+ const m=document.getElementById("msg");const url=montarLista();
+ if(!url){m.textContent="Preencha a lista: servidor, usuario e senha (ou o endereco M3U).";return}
+ const r=await chamar("criar",{usuario:document.getElementById("u").value.trim(),
+  senhaCliente:document.getElementById("s").value,
+  dias:+document.getElementById("dias").value,listaUrl:url});
+ if(r.erro){m.textContent=r.erro;return}
+ m.style.color="#34d399";m.textContent="Cliente criado.";mostrar(r.clientes);}
 </script></body></html>
