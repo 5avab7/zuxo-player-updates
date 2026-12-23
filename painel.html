@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel Zumo</title>
+<style>body{font-family:system-ui;background:#0B0E14;color:#fff;margin:0;padding:16px}
+input,button{font-size:16px;padding:12px;border-radius:10px;border:1px solid #333;background:#161b26;color:#fff;width:100%;box-sizing:border-box;margin:6px 0}
+button{background:#F59E0B;color:#000;font-weight:700;border:0}
+.card{background:#121722;border-radius:14px;padding:14px;margin:10px 0}
+.row{display:flex;gap:8px}.row button{flex:1}.muted{color:#9aa4b2;font-size:14px}</style></head>
+<body><h2>Painel Zumo Player</h2>
+<div id="login"><input id="senha" type="password" placeholder="Senha do painel">
+<button onclick="entrar()">Entrar</button></div>
+<div id="app" style="display:none">
+<h3>Novo cliente</h3>
+<input id="u" placeholder="Usuário"><input id="s" placeholder="Senha do cliente">
+<input id="dias" type="number" value="30" placeholder="Dias">
+<input id="lista" placeholder="URL da lista (opcional)">
+<button onclick="criar()">Criar cliente</button>
+<h3>Clientes</h3><div id="listaClientes"></div></div>
+<script>
+const API="https://kafwilykcxzocdioxtpg.supabase.co/functions/v1/admin";
+const KEY="sb_publishable_65Oi1JxqrknJwqdirXxLDg_kOLGppXU";
+let senha="";
+async function chamar(acao,dados={}){
+ const r=await fetch(API,{method:"POST",headers:{"Content-Type":"application/json",
+ "Authorization":"Bearer "+KEY,"apikey":KEY,"x-admin-senha":senha},
+ body:JSON.stringify({acao,...dados})});
+ return r.json();
+}
+async function entrar(){senha=document.getElementById("senha").value;
+ const r=await chamar("listar"); if(r.erro){alert("Senha errada");return}
+ document.getElementById("login").style.display="none";
+ document.getElementById("app").style.display="block"; mostrar(r.clientes);}
+function mostrar(cs){document.getElementById("listaClientes").innerHTML=cs.map(c=>
+ `<div class="card"><b>${c.usuario}</b> <span class="muted">${c.status} · renova ${c.renova_em}</span>
+ <div class="row"><button onclick="acao('renovar','${c.usuario}')">+30 dias</button>
+ <button onclick="acao('${c.status==="ativo"?"bloquear":"ativar"}','${c.usuario}')">${c.status==="ativo"?"Bloquear":"Ativar"}</button></div></div>`).join("");}
+async function acao(a,u){const r=await chamar(a,{usuario:u});mostrar(r.clientes);}
+async function criar(){const r=await chamar("criar",{usuario:u.value,senhaCliente:s.value,
+ dias:+dias.value,listaUrl:lista.value||null}); if(r.erro){alert(r.erro);return} mostrar(r.clientes);}
+</script></body></html>
