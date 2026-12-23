@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "4.2.3",
+  "versionCode": 67,
+  "versionName": "4.2.4",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Banners casam pelo titulo em portugues."
+  "notes": "Botoes das plataformas na identidade minimalista."
 }
