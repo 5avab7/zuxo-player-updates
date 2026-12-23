@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "4.4.1",
+  "versionCode": 72,
+  "versionName": "4.5.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Abertura tela cheia e icone sem placa branca."
+  "notes": "Abertura e abas instantaneas, Fire Stick leve, temporadas expansivel e atualizacao automatica."
 }
