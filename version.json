@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "4.3.1",
+  "versionCode": 70,
+  "versionName": "4.4.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Busca so ao apertar pesquisar, em todas as lupas."
+  "notes": "Lista automatica da assinatura, sem inserir lista manualmente."
 }
