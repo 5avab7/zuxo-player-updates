@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "4.0.7",
+  "versionCode": 61,
+  "versionName": "4.0.8",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Avatares Cinema recortados na proporcao exata."
+  "notes": "Voltar na criacao de perfil: botao e seta."
 }
