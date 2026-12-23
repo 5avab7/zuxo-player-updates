@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "4.2.4",
+  "versionCode": 68,
+  "versionName": "4.3.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Botoes das plataformas na identidade minimalista."
+  "notes": "Login de assinatura, banner navegavel, canais adultos excluidos e perfil corrigido."
 }
