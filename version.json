@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "4.2.1",
+  "versionCode": 65,
+  "versionName": "4.2.2",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Correcao do travamento dos banners em alta."
+  "notes": "Banners calculados em segundo plano, sem travar a Inicio."
 }
