@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "4.2.2",
+  "versionCode": 66,
+  "versionName": "4.2.3",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Banners calculados em segundo plano, sem travar a Inicio."
+  "notes": "Banners casam pelo titulo em portugues."
 }
