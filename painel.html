@@ -7,7 +7,7 @@ button{background:#F59E0B;color:#000;font-weight:700;border:0}
 .card{background:#121722;border-radius:14px;padding:14px;margin:10px 0}
 .row{display:flex;gap:8px}.row button{flex:1}.muted{color:#9aa4b2;font-size:14px}</style></head>
 <body><h2>Painel Zumo Player</h2>
-<div id="login"><input id="senha" type="password" placeholder="Senha do painel">
+<div id="login"><div style="display:flex;gap:8px"><input id="senha" type="password" placeholder="Senha do painel" style="flex:1"><button type="button" style="width:56px" onclick="olho()">👁</button></div><p id="erro" style="color:#f87171"></p>
 <button onclick="entrar()">Entrar</button></div>
 <div id="app" style="display:none">
 <h3>Novo cliente</h3>
@@ -26,10 +26,12 @@ async function chamar(acao,dados={}){
  body:JSON.stringify({acao,...dados})});
  return r.json();
 }
+function olho(){const i=document.getElementById("senha");i.type=i.type==="password"?"text":"password";}
 async function entrar(){senha=document.getElementById("senha").value;
- const r=await chamar("listar"); if(r.erro){alert("Senha errada");return}
+ const e=document.getElementById("erro");e.textContent="Entrando...";
+ try{const r=await chamar("listar"); if(r.erro){e.textContent="Senha errada";return}
  document.getElementById("login").style.display="none";
- document.getElementById("app").style.display="block"; mostrar(r.clientes);}
+ document.getElementById("app").style.display="block"; mostrar(r.clientes);}catch(err){e.textContent="Erro de conexao: "+err.message;}}
 function mostrar(cs){document.getElementById("listaClientes").innerHTML=cs.map(c=>
  `<div class="card"><b>${c.usuario}</b> <span class="muted">${c.status} · renova ${c.renova_em}</span>
  <div class="row"><button onclick="acao('renovar','${c.usuario}')">+30 dias</button>
