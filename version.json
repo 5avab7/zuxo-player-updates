@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "4.6.0",
+  "versionCode": 76,
+  "versionName": "4.6.1",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Banco de logos de canais com 600 canais."
+  "notes": "Atualizacao com segunda rota e erro visivel, banco de logos."
 }
