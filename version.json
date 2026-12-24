@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "4.5.1",
+  "versionCode": 74,
+  "versionName": "4.5.2",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Busca rapida, series so com temporadas, caneta no controle e downloads offline."
+  "notes": "Editar perfil navegavel no controle e conteudo aparecendo rapido."
 }
