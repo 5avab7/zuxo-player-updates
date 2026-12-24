@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "4.5.0",
+  "versionCode": 73,
+  "versionName": "4.5.1",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Abertura e abas instantaneas, Fire Stick leve, temporadas expansivel e atualizacao automatica."
+  "notes": "Busca rapida, series so com temporadas, caneta no controle e downloads offline."
 }
