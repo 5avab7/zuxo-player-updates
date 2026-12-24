@@ -30,7 +30,7 @@ label{color:#9aa4b2;font-size:14px}</style></head>
 <div id="camposM3u" style="display:none">
 <label>Endereço M3U</label><input id="m3u" placeholder="http://.../lista.m3u"></div>
 <label>EPG (opcional)</label><input id="epg" placeholder="http://.../epg.xml">
-<button onclick="criar()">Criar cliente</button>
+<button id="btnSalvar" onclick="criar()">Criar cliente</button>
 <p id="msg" style="color:#f87171"></p>
 <h3>Clientes</h3><div id="listaClientes"></div></div>
 <script>
@@ -62,17 +62,27 @@ async function entrar(){senha=document.getElementById("senha").value;
  document.getElementById("login").style.display="none";
  document.getElementById("app").style.display="block"; mostrar(r.clientes);}
  catch(err){e.textContent="Erro de conexao: "+err.message;}}
+let editando=null;
 function mostrar(cs){document.getElementById("listaClientes").innerHTML=cs.map(c=>
  `<div class="card"><b>${c.usuario}</b> <span class="muted">${c.status} · renova ${c.renova_em}</span>
- <div class="row"><button onclick="acao('renovar','${c.usuario}')">+30 dias</button>
+ <div class="row"><button onclick="editar('${c.usuario}')">✏️ Editar</button>
+ <button onclick="acao('renovar','${c.usuario}')">+30 dias</button>
  <button onclick="acao('${c.status==="ativo"?"bloquear":"ativar"}','${c.usuario}')">${c.status==="ativo"?"Bloquear":"Ativar"}</button></div></div>`).join("");}
+function editar(u){editando=u;document.getElementById("u").value=u;
+ document.getElementById("u").disabled=true;
+ document.getElementById("s").value="";document.getElementById("s").placeholder="Nova senha (vazio = manter)";
+ document.getElementById("btnSalvar").textContent="Salvar edição de "+u;
+ window.scrollTo({top:0,behavior:"smooth"});}
 async function acao(a,u){const r=await chamar(a,{usuario:u});mostrar(r.clientes);}
 async function criar(){
  const m=document.getElementById("msg");const url=montarLista();
  if(!url){m.textContent="Preencha a lista: servidor, usuario e senha (ou o endereco M3U).";return}
- const r=await chamar("criar",{usuario:document.getElementById("u").value.trim(),
+ const dados={usuario:document.getElementById("u").value.trim(),
   senhaCliente:document.getElementById("s").value,
-  dias:+document.getElementById("dias").value,listaUrl:url});
+  dias:+document.getElementById("dias").value,listaUrl:url};
+ const r=await chamar(editando?"editar":"criar",dados);
  if(r.erro){m.textContent=r.erro;return}
- m.style.color="#34d399";m.textContent="Cliente criado.";mostrar(r.clientes);}
+ m.style.color="#34d399";m.textContent=editando?"Cliente atualizado.":"Cliente criado.";
+ editando=null;document.getElementById("u").disabled=false;
+ document.getElementById("btnSalvar").textContent="Criar cliente";mostrar(r.clientes);}
 </script></body></html>
