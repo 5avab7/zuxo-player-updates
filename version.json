@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "4.6.3",
+  "versionCode": 79,
+  "versionName": "4.6.4",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Lista baixa com retomada e progresso real, sem falso sem internet."
+  "notes": "Importacao da lista muito mais rapida."
 }
