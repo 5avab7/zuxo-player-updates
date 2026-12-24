@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "4.5.2",
+  "versionCode": 75,
+  "versionName": "4.6.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Editar perfil navegavel no controle e conteudo aparecendo rapido."
+  "notes": "Banco de logos de canais com 600 canais."
 }
