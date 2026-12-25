@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "4.6.4",
+  "versionCode": 80,
+  "versionName": "4.7.0",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Importacao da lista muito mais rapida."
+  "notes": "Auditoria completa: bugs, travamentos e atualizacao de lista silenciosa e rapida."
 }
