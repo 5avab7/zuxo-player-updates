@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "4.7.1",
+  "versionCode": 82,
+  "versionName": "4.7.2",
   "apkUrl": "zumo-player.apk.b64",
-  "notes": "Abertura sem baixar a lista de novo: conferencia a cada 6 horas."
+  "notes": "Sem banner em Filmes, Series e TV."
 }
