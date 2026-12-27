@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.24",
-  "apkUrl": "https://muse.ai/files/1475927605609605/3004221123284467/pqdo7c92ukpkt69rflxkfq7w/balao-tradutor-hq-v1.24.apk",
-  "notes": "Preenchimento natural: caixa com degradê ou cor mantém o visual original, só as letras são trocadas."
+  "versionCode": 35,
+  "versionName": "1.25",
+  "apkUrl": "https://muse.ai/files/1475927605609605/1049979530796966/j84wwhq0cpp9xp7n19a8xzrh/balao-tradutor-hq-v1.25.apk",
+  "notes": "Tradução nunca sai do limite do balão nem sobrepõe outro balão."
 }
