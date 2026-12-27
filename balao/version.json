@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.25",
-  "apkUrl": "https://muse.ai/files/1475927605609605/1049979530796966/j84wwhq0cpp9xp7n19a8xzrh/balao-tradutor-hq-v1.25.apk",
-  "notes": "Tradução nunca sai do limite do balão nem sobrepõe outro balão."
+  "versionCode": 36,
+  "versionName": "1.26",
+  "apkUrl": "https://muse.ai/files/1475927605609605/2211177132819082/hondioh10m8o9d2kurzmg6s1/balao-tradutor-hq-v1.26.apk",
+  "notes": "Não agrupa através do contorno: narração e balão ficam separados."
 }
